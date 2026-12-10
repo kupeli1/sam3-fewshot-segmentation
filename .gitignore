@@ -1,0 +1,7 @@
+.env
+hf_cache/
+checkpoints/*.pth
+checkpoints/*.png
+temp_dataset/
+__pycache__/
+*.pyc

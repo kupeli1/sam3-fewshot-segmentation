@@ -1,0 +1,11 @@
+transformers
+huggingface_hub
+pycocotools
+opencv-python-headless
+matplotlib
+tqdm
+jupyterlab
+albumentations
+scikit-learn
+gradio
+numpy<2

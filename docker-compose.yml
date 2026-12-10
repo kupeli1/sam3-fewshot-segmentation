@@ -1,0 +1,23 @@
+version: "3.8"
+services:
+  sam3-prototip:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sam3-prototip
+    environment:
+      - HF_TOKEN=${HF_TOKEN}
+      - HF_HOME=/root/.cache/huggingface
+    ports:
+      - "7861:7861"
+    volumes:
+      - ./dataset:/app/dataset
+      - ./checkpoints:/app/checkpoints
+      - ./hf_cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
