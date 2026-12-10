@@ -30,6 +30,6 @@ A containerized, end-to-end few-shot semantic segmentation pipeline built on top
 ### 2. Configure Environment
 Clone the repository and create your `.env` file from the template:
 ```bash
-git clone [https://github.com/kupeli1/sam3-fewshot-segmentation.git](https://github.com/kupeli1/sam3-fewshot-segmentation.git)
+git clone https://github.com/kupeli1/sam3-fewshot-segmentation.git
 cd sam3-fewshot-segmentation
 cp .env.example .env
